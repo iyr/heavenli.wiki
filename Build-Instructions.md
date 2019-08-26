@@ -39,19 +39,19 @@ $ reboot
 __1.)__ Install __Microsoft Visual Studio__ (Recommended: Community), __include Windows 10 SDKs during installation__  
 [Microsoft Visual Studio][mvs]
 
-__2.)__ Install __Miniconda x86 Python 3.x__ ( 64-bit HeavenLi is not supported on Windows at this time )  
-When, prompted __add Miniconda to PATH__ otherwise compilation will likely fail due not finding requisite files.
+__2.)__ Install __Miniconda x86 Python 3.x__ ( 64-bit HeavenLi is not supported on Windows at this time because microsoft )  
+When, prompted __add Miniconda to PATH__ otherwise compilation will likely fail due the compiler not finding requisite files.  
 [Miniconda][miniconda]
 
 __3.)__ Install __PyOpenGL__:  
-download PyOpenGL wheel from UC Irvine's python libs, grab the version matching your python subversion (eg. if using Python 3.6, download "PyOpenGL-3.1.3b2-cp36-cp36m-win32.whl" )  
+Download PyOpenGL wheel from UC Irvine's python libs, grab the version matching your python subversion (eg. if using Python 3.6, grab "PyOpenGL-3.1.3b2-cp36-cp36m-win32.whl" )  
 [PyOpenGL][pyopenglwindl]  
 Open a windows command line:  
 ```sh
-cd c:\**PATH TO WHEEL FILE**\
+cd c:\[PATH TO WHEEL FILE]\
 pip install PyOpenGL*.whl
 ```
-__"Why do I need to download the .whl file? Can't I just install PyOpenGL from PyPI with pip3?"__
+__"Why do I need to download the .whl file? Can't I just install PyOpenGL from PyPI with pip3?"__  
 As of writing, the PyOpenGL package from the official Python Package Index is broken on Windows and HeavenLi will fail to build/run.
 
 __4.)__ Install necessary python3 packages:
@@ -80,6 +80,6 @@ __6.)__ Download and extract github repo
 __7.)__ Navigate to repo directory and build
 In a windows command line:
 ```sh
-cd c:\**PATH TO HEAVENLI REPO**\heavenli_pyopengl
+cd c:\[PATH TO HEAVENLI REPO]\heavenli_pyopengl
 .\make_ext.bat
 ```
