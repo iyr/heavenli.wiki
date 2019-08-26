@@ -59,11 +59,11 @@ __4.)__ Install necessary python3 packages:
 $ pip3 install numpy cobs pyserial
 ```
 
-__5.)__ Install OpenGL Extensions (glext)
-[glext][glextdl]
-Move all files in `glext\include\gl\` to `c:\Program Files(x86)\Windows Kits\10\include\**VERSION**\um\gl\`
-Move `glext\lib\glext.lib` to `c:\Program Files(x86)\Windows Kits\10\Lib\**VERSION**\um\x86\`
-Move `glext\lib\glext.dll` to `c:\windows\system32\`
+__5.)__ Install OpenGL Extensions (glext)  
+[glext][glextdl]  
+Move all files in `glext\include\gl\` to `c:\Program Files(x86)\Windows Kits\10\include\**VERSION**\um\gl\`  
+Move `glext\lib\glext.lib` to `c:\Program Files(x86)\Windows Kits\10\Lib\**VERSION**\um\x86\`  
+Move `glext\lib\glext.dll` to `c:\windows\system32\`  
 
 [heavenli_alpha1.0_windows]: <https://github.com/iyr/heavenli/raw/master/builds/heavenli_alpha1.0_windows.zip>
 
