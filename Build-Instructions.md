@@ -1,11 +1,11 @@
 ### Build Instructions
-##### Linux/Raspbian (may be incomplete on some systems):
+### Linux/Raspbian (may be incomplete on some systems):
 __1.)__ Install Python3 and required packages via OS package manager:
-Fedora 22 and newer:
+**Fedora 22** and newer:
 ```sh
 $ sudo dnf install -y python3 mesa-utils freeglut3-dev
 ```
-Raspbian Stretch and newer:
+**Raspbian Stretch** and newer:
 ```sh
 $ sudo apt-get install python3 mesa-utils freeglut3-dev
 ```
@@ -35,7 +35,7 @@ $ sudo raspi-config
 $ reboot
 ```
 
-##### Windows 10 (may be incomplete on some systems):
+### Windows 10 (may be incomplete on some systems):
 __1.)__ Install __Microsoft Visual Studio__ (Recommended: Community), __include Windows 10 SDKs during installation__
 [Microsoft Visual Studio][mvs]
 
