@@ -36,7 +36,7 @@ $ reboot
 ```
 
 ### Windows 10 (may be incomplete on some systems):
-__1.)__ Install __Microsoft Visual Studio__ (Recommended: Community), __include Windows 10 SDKs during installation__
+__1.)__ Install __Microsoft Visual Studio__ (Recommended: Community), __include Windows 10 SDKs during installation__  
 [Microsoft Visual Studio][mvs]
 
 __2.)__ Install __Miniconda x86 Python 3.x__ ( 64-bit HeavenLi is not supported on Windows at this time )
@@ -44,7 +44,7 @@ When, prompted __add Miniconda to PATH__ otherwise compilation will likely fail 
 [Miniconda][miniconda]
 
 __3.)__ Install __PyOpenGL__:
-download PyOpenGL wheel from UC Irvine's python libs, grab the version matching your python subversion (eg. if using Python 3.6, download "PyOpenGLâ€‘3.1.3b2â€‘cp36â€‘cp36mâ€‘win32.whl" )
+download PyOpenGL wheel from UC Irvine's python libs, grab the version matching your python subversion (eg. if using Python 3.6, download "PyOpenGL-3.1.3b2-cp36-cp36m-win32.whl" )
 [PyOpenGL][pyopenglwindl]
 Open a windows command line:
 ```sh
