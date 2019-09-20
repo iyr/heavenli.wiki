@@ -11,7 +11,7 @@ $ sudo apt-get install python3 mesa-utils freeglut3-dev
 ```
 __2.)__ Install necessary python3 packages:
 ```sh
-$ pip3 install pyopengl numpy cobs
+$ pip3 install pyopengl numpy cobs pytweening freetype-py
 ```
 __3.)__ Grab Repo and build:
 ```sh
@@ -56,7 +56,7 @@ As of writing, the PyOpenGL package from the official Python Package Index is br
 
 __4.)__ Install necessary python3 packages:
 ```sh
-$ pip3 install numpy cobs pyserial
+$ pip3 install numpy cobs pyserial pytweening freetype-py
 ```
 
 __5.)__ Install OpenGL Extensions (glext)  
