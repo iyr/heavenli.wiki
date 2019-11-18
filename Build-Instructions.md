@@ -11,7 +11,7 @@ $ sudo apt-get install python3 python3-devel mesa-utils freeglut3-dev
 ```
 __2.)__ Install necessary python3 packages:
 ```sh
-$ pip3 install pyopengl numpy cobs pytweening freetype-py
+$ pip3 install pyopengl numpy cobs pytweening freetype-py pyserial
 ```
 __3.)__ Grab Repo and build:
 ```sh
