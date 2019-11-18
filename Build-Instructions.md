@@ -3,11 +3,11 @@
 __1.)__ Install Python3 and required packages via OS package manager:
 **Fedora 22** and newer:
 ```sh
-$ sudo dnf install -y python3 mesa-utils freeglut3-dev
+$ sudo dnf install -y python3 python3-devel mesa-utils freeglut3-dev
 ```
 **Raspbian Stretch** and newer:
 ```sh
-$ sudo apt-get install python3 mesa-utils freeglut3-dev
+$ sudo apt-get install python3 python3-devel mesa-utils freeglut3-dev
 ```
 __2.)__ Install necessary python3 packages:
 ```sh
