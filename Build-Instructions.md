@@ -7,7 +7,7 @@ $ sudo dnf install -y python3 python3-devel mesa-utils freeglut3-dev
 ```
 **Raspbian Stretch** and newer:
 ```sh
-$ sudo apt-get install python3 python3-devel mesa-utils freeglut3-dev
+$ sudo apt-get install python3 python3-dev mesa-utils freeglut3-dev
 ```
 __2.)__ Install necessary python3 packages:
 ```sh
